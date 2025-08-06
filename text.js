@@ -1,2 +1,2 @@
-const hi = "happy";
+const be = "happy";
 console.log(hi);
